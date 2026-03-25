@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Простой голосовой чат</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Голосовой чат</h1>
+      <p class="hint">Введите название комнаты и подключитесь с другого компьютера в ту же комнату.</p>
+
+      <div class="controls">
+        <label for="roomId">ID комнаты</label>
+        <input id="roomId" type="text" placeholder="например, team-room" maxlength="50" />
+        <button id="joinBtn">Подключиться</button>
+      </div>
+
+
+      <div class="actions">
+        <button id="muteBtn" disabled>Выключить микрофон</button>
+        <button id="screenBtn" disabled>Показать экран</button>
+        <button id="leaveBtn" disabled>Выйти</button>
+      </div>
+
+      <p id="status" class="status">Статус: не подключен</p>
+
+      <video id="remoteVideo" autoplay playsinline style="width:100%;max-height:320px;display:none;"></video>
+      <audio id="remoteAudio" autoplay></audio>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

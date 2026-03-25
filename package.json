@@ -1,0 +1,20 @@
+{
+  "name": "simple-voice-chat",
+  "version": "1.0.0",
+  "description": "Simple cross-platform voice chat with WebRTC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "webrtc",
+    "voice",
+    "chat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.8.1"
+  }
+}
